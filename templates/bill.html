@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Bills</h3>
+<ul>
+{% for b in bills %}
+<li>Table {{ b.table }} - {{ b.status }} - {{ b.total_amount }}</li>
+{% endfor %}
+</ul>
+{% endblock %}
+
+

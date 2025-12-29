@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Tables</h3>
+<table border="1">
+<tr><th>No</th><th>Capacity</th><th>Status</th></tr>
+{% for t in tables %}
+<tr>
+<td>{{ t.table_number }}</td>
+<td>{{ t.seating_capacity }}</td>
+<td>{{ t.status }}</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}
+
+

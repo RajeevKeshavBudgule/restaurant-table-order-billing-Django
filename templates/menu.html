@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Menu</h3>
+<ul>
+{% for item in menu %}
+<li>{{ item.name }} - {{ item.price }}</li>
+{% endfor %}
+</ul>
+{% endblock %}
+
